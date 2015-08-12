@@ -1,0 +1,1 @@
+Python script to rotate the isapi redirect log files.
